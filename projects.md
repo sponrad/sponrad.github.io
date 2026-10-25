@@ -6,6 +6,14 @@ permalink: /projects/
 
 Since 2011. In loose order of age / activeness.
 
+**[<img src="/assets/screencrop.png" width="75" style="border-radius: 5px;"> ScreenCrop](https://github.com/sponrad/screencrop)**
+
+Use only the working part of a damaged MacBook screen. A native Swift menu bar app that creates a virtual display the size of the working area and streams it, pixel for pixel, into the corner of the built-in screen that still works. Built after a speaker fell on my laptop lid.
+
+[Github](https://github.com/sponrad/screencrop) |
+[Download](https://github.com/sponrad/screencrop/releases/latest) |
+[Write-up]({% post_url 2026-10-25-screencrop %})
+
 **<img src="/assets/songspiano.png" width="75" style="border-radius: 5px;"> SongsPiano**
 
 Chrome extension that adds piano chord diagrams to Songsterr chord pages. Click a chord label and you get a piano keyboard under the usual guitar diagram, with standard chord tones parsed via tonal.js. Built as a Manifest V3 content script.
