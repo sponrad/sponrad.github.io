@@ -6,6 +6,36 @@ permalink: /projects/
 
 Since 2011. In loose order of age / activeness.
 
+**[Split and Play](https://splitandplay.com/)**
+
+A Mac app that records a song from your computer, splits it into vocals, piano, guitar, bass, and drums on your own machine, then lets you mute your part, slow it down, loop a hard bar, and practice along. No upload, no subscription.
+
+[Site](https://splitandplay.com/)
+
+**[ToneSlapper](https://toneslapper.com/)**
+
+A browser replacement for Roland's JUNO-DS Tone Manager. Build songs (keyboard setups: which patch plays on which keys, with level, pan, and octave), put them in setlists, and send them to the keyboard over USB MIDI with Web MIDI SysEx. Free browser demo with a virtual JUNO; Chrome or Edge.
+
+[Site](https://toneslapper.com/)
+
+**[Pack Clicker](https://packclicker.devlabtech.com/)**
+
+A card-collecting clicker game. Click for gold, buy upgrades and booster packs, send cards on tavern quests, and fight in the Pit. The goal is to find the one God card.
+
+[Play](https://packclicker.devlabtech.com/)
+
+**[AI Battle Bots](https://battlebots.devlabtech.com/)**
+
+Build bots from parts, write English instructions and rules, and fight in a free-for-all arena. Parts include wheels, guns, armor, and more; an LLM can turn plain-language instructions into a rule program.
+
+[Play](https://battlebots.devlabtech.com/)
+
+**[HealthyMCP](https://healthymcp.com/)**
+
+Remote monitoring for Model Context Protocol servers. Uptime / connectivity checks, tool listing validation, resource monitoring, and a free connection test with no signup required.
+
+[Site](https://healthymcp.com/)
+
 **[<img src="/assets/screencrop.png" width="75" style="border-radius: 5px;"> ScreenCrop](https://github.com/sponrad/screencrop)**
 
 Use only the working part of a damaged MacBook screen. A native Swift menu bar app that creates a virtual display the size of the working area and streams it, pixel for pixel, into the corner of the built-in screen that still works. Built after a speaker fell on my laptop lid.
